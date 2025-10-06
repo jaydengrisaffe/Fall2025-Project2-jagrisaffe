@@ -1,0 +1,7 @@
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/Fall2025-Project2-jagrisaffe
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/appsettings.Development.json
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/appsettings.json
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/Fall2025-Project2-jagrisaffe.dll
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/Fall2025-Project2-jagrisaffe.deps.json
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/Fall2025-Project2-jagrisaffe.runtimeconfig.json
+/var/folders/16/h75lkzy10f93wp4jnn76gmfm0000gn/T/rider-publish7265457476529307713/Fall2025-Project2-jagrisaffe.pdb

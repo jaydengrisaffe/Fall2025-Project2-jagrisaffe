@@ -1,0 +1,111 @@
+body {
+    background-image: url('surf-engine-pic.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+#searchResults, #time {
+    visibility: hidden;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    text-align: left;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+#engine-name {
+    font-size: 3em;
+    color: #4CAF50;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 20px;
+    -webkit-text-stroke: 2px navy;
+    text-shadow: 0 0 10px #4CAF50, 0 0 20px #4CAF50;
+}
+
+#query {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    margin-right: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.search-input-group button, #time-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    margin: 5px;
+    background-color: #007bff; 
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.search-input-group button:hover, #time-button:hover {
+    background-color: #0056b3;
+}
+c
+.result-item {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}
+
+.result-title {
+    font-size: 1.5em;
+    color: #ADD8E6;
+}
+
+.result-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.result-title a:hover {
+    color: #4CAF50;
+}
+
+.result-link {
+    color: #90EE90;
+    font-size: 0.9em;
+    display: block;
+    margin: 5px 0;
+}
+
+.result-snippet {
+    color: #f0f0f0;
+    line-height: 1.5;
+}
+
+.error-msg {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+#time {
+    color: #f0f0f0;
+    text-align: center;
+    font-size: 1.5em;
+    padding: 20px;
+    background-color: rgba(0, 123, 255, 0.8);
+    border-radius: 10px;
+}

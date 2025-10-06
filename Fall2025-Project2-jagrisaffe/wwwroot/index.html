@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="surfer-favicon.png">
+    <title>SURF THE WEB</title>
+
+    <link rel="stylesheet" href="site.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/dark-hive/jquery-ui.min.css"
+          integrity="sha512-gCFexX+67Pl9rPa75MMyEH2I5jbD5tqij8VBYcsLVwgVfVEdfon+9CEjVnXPtqoHLXjxrjMcyHLaee65dt/jxw=="
+          crossorigin="anonymous"/>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"
+            integrity="sha512-57oZ/vW8ANMjR/KQ6Be9v/+/h6bq9/l3f0Oc7vn6qMqyhvPd1cvKBRWWpzu0QoneImqr2SkmO4MSqU+RpHom3Q=="
+            crossorigin="anonymous"></script>
+
+    <script src="site.js" defer></script>
+</head>
+<body>
+<div id="search-container">
+    <h1 id="engine-name" class="header-link">SURF THE WEB</h1>
+
+    <div class="search-input-group">
+        <input type="text" id="query" placeholder="Suf the web..." />
+
+        <button id="search-button" value="Search">Search</button>
+
+        <button id="lucky-button" value="I'm Feeling Lucky">I'm Feeling Lucky</button>
+    </div>
+
+    <button id="time-button">Show Current Time</button>
+</div>
+
+<div id="searchResults">
+</div>
+
+<div id="time" title="Current Time">
+</div>
+</body>
+</html>
