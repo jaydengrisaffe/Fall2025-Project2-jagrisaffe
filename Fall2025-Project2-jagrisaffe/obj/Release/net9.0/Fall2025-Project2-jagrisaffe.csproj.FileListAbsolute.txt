@@ -96,4 +96,5 @@
 /Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/ref/Fall2025-Project2-jagrisaffe.dll
 /Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/compressed/5yeao1w2ec-qr2oeuip3f.gz
 /Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/compressed/7b1672ryoc-wwwi7zjr5w.gz
-/Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/compressed/9i63d0sqwk-r0pwtufxgw.gz
+/Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/Fall2025-Project2-jagrisaffe.sourcelink.json
+/Users/jaydengrisaffe/RiderProjects/Fall2025-Project2-jagrisaffe/Fall2025-Project2-jagrisaffe/obj/Release/net9.0/compressed/9i63d0sqwk-7pg4tv6sn9.gz

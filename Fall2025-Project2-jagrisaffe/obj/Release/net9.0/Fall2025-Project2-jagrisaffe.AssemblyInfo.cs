@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fall2025-Project2-jagrisaffe")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bce60c3e6b7f49bbe6d8f304b084c6bd166813f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fall2025-Project2-jagrisaffe")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fall2025-Project2-jagrisaffe")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
